@@ -1,0 +1,68 @@
+.app {
+  text-align: center;
+  max-width: 500px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+.app h1{
+  font-size: 46px;
+  font-weight: 600;
+  color: steelblue ;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.input-section input {
+  padding: 10px;
+  width: 70%;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.input-section button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  border: none;
+  background-color: steelblue;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.task-list li.completed span {
+  text-decoration: line-through;
+  color: gray;
+  cursor: pointer;
+}
+
+.task-list li span {
+  flex-grow: 1;
+  font-size: 24px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.task-list li a{
+  all: unset;
+  color: red;
+  font-size: 24px;
+}
